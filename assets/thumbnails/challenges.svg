@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 780" role="img" aria-label="challenges resource preview">
+    <style>
+      .brand{font:700 17px Arial,sans-serif;letter-spacing:4px;fill:#bd9860}
+      .title{font:58px Georgia,serif;fill:#243b3d}
+      .sub{font:700 14px Arial,sans-serif;letter-spacing:2px;fill:#667174}
+      .small{font:700 13px Arial,sans-serif;letter-spacing:2px;fill:#667174}
+      .cardword{font:700 17px Arial,sans-serif;letter-spacing:1px;fill:#243b3d}
+    </style>
+<rect width="600" height="780" fill="#f7f5ef"/>
+<text x="48" y="58" class="brand">FIVE SHEET PRESS</text>
+<text x="48" y="140" class="title">30 Creative</text><text x="48" y="195" class="title">Colour</text><text x="48" y="250" class="title">Challenges</text>
+<text x="48" y="295" class="sub">SHORT INVITATIONS TO EXPERIMENT</text>
+<rect x="48" y="360" width="78" height="42" rx="4" fill="#a8b98a"/><rect x="153" y="360" width="78" height="42" rx="4" fill="#e7b8bd"/><rect x="258" y="360" width="78" height="42" rx="4" fill="#a9c6d5"/><rect x="363" y="360" width="78" height="42" rx="4" fill="#647a68"/><rect x="468" y="360" width="78" height="42" rx="4" fill="#e8c85a"/><rect x="48" y="422" width="78" height="42" rx="4" fill="#80b8b0"/><rect x="153" y="422" width="78" height="42" rx="4" fill="#e7c65a"/><rect x="258" y="422" width="78" height="42" rx="4" fill="#d96b50"/><rect x="363" y="422" width="78" height="42" rx="4" fill="#83b7d8"/><rect x="468" y="422" width="78" height="42" rx="4" fill="#3f7158"/><rect x="48" y="484" width="78" height="42" rx="4" fill="#a8b98a"/><rect x="153" y="484" width="78" height="42" rx="4" fill="#e7b8bd"/><rect x="258" y="484" width="78" height="42" rx="4" fill="#a9c6d5"/><rect x="363" y="484" width="78" height="42" rx="4" fill="#647a68"/><rect x="468" y="484" width="78" height="42" rx="4" fill="#e8c85a"/><rect x="48" y="546" width="78" height="42" rx="4" fill="#80b8b0"/><rect x="153" y="546" width="78" height="42" rx="4" fill="#e7c65a"/><rect x="258" y="546" width="78" height="42" rx="4" fill="#d96b50"/><rect x="363" y="546" width="78" height="42" rx="4" fill="#83b7d8"/><rect x="468" y="546" width="78" height="42" rx="4" fill="#3f7158"/><rect x="48" y="608" width="78" height="42" rx="4" fill="#a8b98a"/><rect x="153" y="608" width="78" height="42" rx="4" fill="#e7b8bd"/><rect x="258" y="608" width="78" height="42" rx="4" fill="#a9c6d5"/><rect x="363" y="608" width="78" height="42" rx="4" fill="#647a68"/><rect x="468" y="608" width="78" height="42" rx="4" fill="#e8c85a"/><rect x="48" y="670" width="78" height="42" rx="4" fill="#80b8b0"/><rect x="153" y="670" width="78" height="42" rx="4" fill="#e7c65a"/><rect x="258" y="670" width="78" height="42" rx="4" fill="#d96b50"/><rect x="363" y="670" width="78" height="42" rx="4" fill="#83b7d8"/><rect x="468" y="670" width="78" height="42" rx="4" fill="#3f7158"/>
+<text x="48" y="710" class="small">OBSERVE · EXPERIMENT · PLAY</text>
+</svg>
